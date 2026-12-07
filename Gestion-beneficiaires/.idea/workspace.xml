@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="eae7da6a-0fa4-4e4b-8086-9dd675a4923a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/aggregates/BeneficiaryAggregate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/commands/CreateBeneficiaryCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/commands/UpdateBeneficiaryCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/controllers/BeneficiaryCommandController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/controllers/BeneficiaryQueryController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/enums/PersonType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/events/BeneficiaryCreatedEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/events/BeneficiaryUpdatedEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/query/entities/Beneficiary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/query/handlers/BeneficiaryEventHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/query/handlers/BeneficiaryQueryHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/query/queries/GetAllBeneficiariesQuery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/query/queries/GetBeneficiaryByIdQuery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/query/repositories/BeneficiaryRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/compose.yaml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="3N8e2gvyS43O77bcUCkG5u8RQFa" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.BeneficiaryServiceApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="BeneficiaryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="beneficiary-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hamza.beneficiaryservice.BeneficiaryServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="eae7da6a-0fa4-4e4b-8086-9dd675a4923a" name="Changes" comment="" />
+      <created>1796632929347</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796632929347</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
