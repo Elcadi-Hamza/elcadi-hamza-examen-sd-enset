@@ -5,32 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="eae7da6a-0fa4-4e4b-8086-9dd675a4923a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/aggregates/TransferAggregate.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/commands/CancelTransferCommand.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/commands/CreateTransferCommand.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/commands/ExecuteTransferCommand.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/commands/RejectTransferCommand.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/controllers/TransferCommandController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/controllers/TransferQueryController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/enums/TransferStatus.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/enums/TransferType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/events/TransferCanceledEvent.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/events/TransferCreatedEvent.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/events/TransferExecutedEvent.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/events/TransferRejectedEvent.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/query/entities/Transfer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/query/handlers/TransferEventHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/query/handlers/TransferQueryHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/query/queries/GetAllTransfersQuery.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/query/queries/GetTransferByIdQuery.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/query/queries/GetTransfersByBeneficiaryQuery.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/query/repositories/TransferRepository.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/beneficiary-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/beneficiary-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/controllers/BeneficiaryQueryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/controllers/BeneficiaryQueryController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/query/handlers/BeneficiaryQueryHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/query/handlers/BeneficiaryQueryHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/beneficiary-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/beneficiary-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/transfer-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/transfer-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/transfer-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/transfer-service/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -74,13 +55,38 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "nodejs_package_manager_path": "npm"
+    "nodejs_package_manager_path": "npm",
+    "run.configurations.included.in.services": "true"
   }
 }]]></component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="KtorApplicationConfigurationType" />
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
   <component name="RunManager" selected="Spring Boot.TransferServiceApplication">
     <configuration name="BeneficiaryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="beneficiary-service" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.hamza.beneficiaryservice.BeneficiaryServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DiscoveryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="discovery-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hamza.discoveryservice.DiscoveryServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GatewayServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="gateway-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hamza.gatewayservice.GatewayServiceApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
