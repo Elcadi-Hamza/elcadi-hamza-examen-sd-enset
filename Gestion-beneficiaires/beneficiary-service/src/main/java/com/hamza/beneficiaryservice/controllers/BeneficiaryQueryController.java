@@ -20,11 +20,9 @@ public class BeneficiaryQueryController {
     private final QueryGateway queryGateway;
 
     @GetMapping
-    public CompletableFuture<List<Beneficiary>> all() {
-        return queryGateway.query(
-                new GetAllBeneficiariesQuery(),
-                ResponseTypes.multipleInstancesOf(Beneficiary.class)
-        );
+    public CompletableFuture<List<Object>> all() {
+        return queryGateway.query(new GetAllBeneficiariesQuery(),
+                ResponseTypes.multipleInstancesOf(Object.class));
     }
 
     @GetMapping("/{id}")

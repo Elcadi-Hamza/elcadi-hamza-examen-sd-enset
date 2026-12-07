@@ -5,13 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="eae7da6a-0fa4-4e4b-8086-9dd675a4923a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/config/CorsConfig.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/beneficiary-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/beneficiary-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/controllers/BeneficiaryQueryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/com/hamza/beneficiaryservice/controllers/BeneficiaryQueryController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/beneficiary-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/beneficiary-service/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/transfer-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/transfer-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/transfer-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/transfer-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/controllers/TransferQueryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/transfer-service/src/main/java/com/hamza/transferservice/controllers/TransferQueryController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../rapport.docx" beforeDir="false" afterPath="$PROJECT_DIR$/../rapport.docx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

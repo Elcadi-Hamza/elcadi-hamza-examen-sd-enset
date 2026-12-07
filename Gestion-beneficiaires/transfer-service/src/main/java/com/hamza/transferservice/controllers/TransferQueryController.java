@@ -21,17 +21,15 @@ public class TransferQueryController {
     private final QueryGateway queryGateway;
 
     @GetMapping
-    public CompletableFuture<List<Transfer>> all() {
+    public CompletableFuture<List<Object>> all() {
         return queryGateway.query(new GetAllTransfersQuery(),
-                ResponseTypes.multipleInstancesOf(Transfer.class));
+                ResponseTypes.multipleInstancesOf(Object.class));
     }
 
-    @GetMapping("/{id}")
-    public CompletableFuture<Transfer> byId(@PathVariable String id) {
-        return queryGateway.query(
-                new GetTransferByIdQuery(id),
-                ResponseTypes.instanceOf(Transfer.class)
-        );
+    @GetMapping("/beneficiary/{beneficiaryId}")
+    public CompletableFuture<List<Object>> byBeneficiary(@PathVariable String beneficiaryId) {
+        return queryGateway.query(new GetTransfersByBeneficiaryQuery(beneficiaryId),
+                ResponseTypes.multipleInstancesOf(Object.class));
     }
 
     @GetMapping("/beneficiary/{beneficiaryId}")
