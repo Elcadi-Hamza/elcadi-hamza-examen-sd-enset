@@ -9,7 +9,6 @@ import org.axonframework.queryhandling.QueryHandler;
 import org.springframework.stereotype.Component;
 
 import java.util.List;
-import java.util.Optional;
 
 @Component
 @RequiredArgsConstructor
@@ -23,7 +22,7 @@ public class BeneficiaryQueryHandler {
     }
 
     @QueryHandler
-    public Optional<Beneficiary> handle(GetBeneficiaryByIdQuery query) {
-        return repository.findById(query.id());
+    public Beneficiary handle(GetBeneficiaryByIdQuery query) {
+        return repository.findById(query.id()).orElse(null);
     }
 }
